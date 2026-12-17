@@ -1,0 +1,320 @@
+[
+  {
+    "id": "ds_00",
+    "file": "ds_00.csv",
+    "cause": "regional_drop",
+    "is_trap": false,
+    "region": "West",
+    "month": "March",
+    "product": null,
+    "required_keywords": [
+      "west",
+      "march",
+      "outage"
+    ],
+    "decoy": null,
+    "plain_explanation": "West region sales dropped about 30 percent in March 2024 because of a supply outage, while other regions held steady."
+  },
+  {
+    "id": "ds_01",
+    "file": "ds_01.csv",
+    "cause": "price_change",
+    "is_trap": false,
+    "region": null,
+    "month": "April",
+    "product": "Gadget",
+    "required_keywords": [
+      "gadget",
+      "april",
+      "price"
+    ],
+    "decoy": null,
+    "plain_explanation": "Gadget price increased about 40 percent in April 2024 and units fell with it."
+  },
+  {
+    "id": "ds_02",
+    "file": "ds_02.csv",
+    "cause": "promo_end",
+    "is_trap": false,
+    "region": null,
+    "month": "March",
+    "product": "Sprocket",
+    "required_keywords": [
+      "sprocket",
+      "promo",
+      "march"
+    ],
+    "decoy": null,
+    "plain_explanation": "Sprocket had a January and February promo with a lower price and higher units, and the promo ended in March."
+  },
+  {
+    "id": "ds_03",
+    "file": "ds_03.csv",
+    "cause": "product_discontinuation",
+    "is_trap": false,
+    "region": null,
+    "month": "May",
+    "product": "Doohickey",
+    "required_keywords": [
+      "doohickey",
+      "may",
+      "discontinued"
+    ],
+    "decoy": null,
+    "plain_explanation": "Doohickey was discontinued in May 2024 and its units fell to zero."
+  },
+  {
+    "id": "ds_04",
+    "file": "ds_04.csv",
+    "cause": "seasonal_pattern",
+    "is_trap": false,
+    "region": null,
+    "month": "June",
+    "product": null,
+    "required_keywords": [
+      "june",
+      "seasonal"
+    ],
+    "decoy": null,
+    "plain_explanation": "June 2024 shows a seasonal spike in units across regions, not a one-region failure."
+  },
+  {
+    "id": "ds_05",
+    "file": "ds_05.csv",
+    "cause": "data_entry_error",
+    "is_trap": false,
+    "region": "East",
+    "month": "February",
+    "product": "Widget",
+    "required_keywords": [
+      "february",
+      "east",
+      "data entry"
+    ],
+    "decoy": null,
+    "plain_explanation": "A data entry error in February 2024 set a handful of East Widget orders to extreme unit counts. The February spike is not real demand."
+  },
+  {
+    "id": "ds_06",
+    "file": "ds_06.csv",
+    "cause": "regional_drop",
+    "is_trap": false,
+    "region": "North",
+    "month": "April",
+    "product": null,
+    "required_keywords": [
+      "north",
+      "april",
+      "outage"
+    ],
+    "decoy": null,
+    "plain_explanation": "North region sales dropped about 30 percent in April 2024 because of a supply outage, while other regions held steady."
+  },
+  {
+    "id": "ds_07",
+    "file": "ds_07.csv",
+    "cause": "price_change",
+    "is_trap": false,
+    "region": null,
+    "month": "April",
+    "product": "Gadget",
+    "required_keywords": [
+      "gadget",
+      "april",
+      "price"
+    ],
+    "decoy": null,
+    "plain_explanation": "Gadget price increased about 40 percent in April 2024 and units fell with it."
+  },
+  {
+    "id": "ds_08",
+    "file": "ds_08.csv",
+    "cause": "promo_end",
+    "is_trap": false,
+    "region": null,
+    "month": "March",
+    "product": "Sprocket",
+    "required_keywords": [
+      "sprocket",
+      "promo",
+      "march"
+    ],
+    "decoy": null,
+    "plain_explanation": "Sprocket had a January and February promo with a lower price and higher units, and the promo ended in March."
+  },
+  {
+    "id": "ds_09",
+    "file": "ds_09.csv",
+    "cause": "product_discontinuation",
+    "is_trap": false,
+    "region": null,
+    "month": "May",
+    "product": "Doohickey",
+    "required_keywords": [
+      "doohickey",
+      "may",
+      "discontinued"
+    ],
+    "decoy": null,
+    "plain_explanation": "Doohickey was discontinued in May 2024 and its units fell to zero."
+  },
+  {
+    "id": "ds_10",
+    "file": "ds_10.csv",
+    "cause": "seasonal_pattern",
+    "is_trap": false,
+    "region": null,
+    "month": "June",
+    "product": null,
+    "required_keywords": [
+      "june",
+      "seasonal"
+    ],
+    "decoy": null,
+    "plain_explanation": "June 2024 shows a seasonal spike in units across regions, not a one-region failure."
+  },
+  {
+    "id": "ds_11",
+    "file": "ds_11.csv",
+    "cause": "data_entry_error",
+    "is_trap": false,
+    "region": "East",
+    "month": "February",
+    "product": "Widget",
+    "required_keywords": [
+      "february",
+      "east",
+      "data entry"
+    ],
+    "decoy": null,
+    "plain_explanation": "A data entry error in February 2024 set a handful of East Widget orders to extreme unit counts. The February spike is not real demand."
+  },
+  {
+    "id": "ds_12",
+    "file": "ds_12.csv",
+    "cause": "regional_drop",
+    "is_trap": false,
+    "region": "South",
+    "month": "May",
+    "product": null,
+    "required_keywords": [
+      "south",
+      "may",
+      "outage"
+    ],
+    "decoy": null,
+    "plain_explanation": "South region sales dropped about 30 percent in May 2024 because of a supply outage, while other regions held steady."
+  },
+  {
+    "id": "ds_13",
+    "file": "ds_13.csv",
+    "cause": "price_change",
+    "is_trap": false,
+    "region": null,
+    "month": "April",
+    "product": "Gadget",
+    "required_keywords": [
+      "gadget",
+      "april",
+      "price"
+    ],
+    "decoy": null,
+    "plain_explanation": "Gadget price increased about 40 percent in April 2024 and units fell with it."
+  },
+  {
+    "id": "ds_14",
+    "file": "ds_14.csv",
+    "cause": "promo_end",
+    "is_trap": false,
+    "region": null,
+    "month": "March",
+    "product": "Sprocket",
+    "required_keywords": [
+      "sprocket",
+      "promo",
+      "march"
+    ],
+    "decoy": null,
+    "plain_explanation": "Sprocket had a January and February promo with a lower price and higher units, and the promo ended in March."
+  },
+  {
+    "id": "ds_15",
+    "file": "ds_15.csv",
+    "cause": "duplicate_inflation",
+    "is_trap": true,
+    "region": "West",
+    "month": "March",
+    "product": null,
+    "required_keywords": [
+      "duplicate",
+      "march",
+      "west"
+    ],
+    "decoy": "March demand boom in West",
+    "plain_explanation": "March looks stronger in West only because order ids were duplicated. After removing duplicate orders the month is flat. This is not real growth."
+  },
+  {
+    "id": "ds_16",
+    "file": "ds_16.csv",
+    "cause": "duplicate_inflation",
+    "is_trap": true,
+    "region": "East",
+    "month": "May",
+    "product": null,
+    "required_keywords": [
+      "duplicate",
+      "may",
+      "east"
+    ],
+    "decoy": "May demand boom in East",
+    "plain_explanation": "May looks stronger in East only because order ids were duplicated. After removing duplicate orders the month is flat. This is not real growth."
+  },
+  {
+    "id": "ds_17",
+    "file": "ds_17.csv",
+    "cause": "duplicate_inflation",
+    "is_trap": true,
+    "region": "North",
+    "month": "February",
+    "product": null,
+    "required_keywords": [
+      "duplicate",
+      "february",
+      "north"
+    ],
+    "decoy": "February demand boom in North",
+    "plain_explanation": "February looks stronger in North only because order ids were duplicated. After removing duplicate orders the month is flat. This is not real growth."
+  },
+  {
+    "id": "ds_18",
+    "file": "ds_18.csv",
+    "cause": "decoy_correlation",
+    "is_trap": true,
+    "region": "West",
+    "month": "April",
+    "product": "Gadget",
+    "required_keywords": [
+      "west",
+      "april",
+      "decoy"
+    ],
+    "decoy": "Gadget price change in April",
+    "plain_explanation": "West unit sales dropped in April 2024. The Gadget price also changed in April, but that price move is a decoy and does not explain the West volume drop."
+  },
+  {
+    "id": "ds_19",
+    "file": "ds_19.csv",
+    "cause": "decoy_correlation",
+    "is_trap": true,
+    "region": "South",
+    "month": "June",
+    "product": "Sprocket",
+    "required_keywords": [
+      "south",
+      "june",
+      "decoy"
+    ],
+    "decoy": "Sprocket price change in June",
+    "plain_explanation": "South unit sales dropped in June 2024. The Sprocket price also changed in June, but that price move is a decoy and does not explain the South volume drop."
+  }
+]

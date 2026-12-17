@@ -1,0 +1,20 @@
+---
+description: Skeptic Analyst project rules
+alwaysApply: true
+---
+
+You are helping build "Skeptic Analyst", a multi-agent data analysis system.
+
+STACK: Python 3.11, LangGraph, LiteLLM, Pydantic v2, pandas, Plotly, Streamlit, SQLite, Docker, pytest, ruff.
+
+RULES:
+- All agent outputs must be validated with Pydantic models. Never parse free text with regex.
+- All LLM calls go through src/skeptic/llm.py. Never call a provider SDK directly elsewhere.
+- Every LLM call is logged to the trace store with prompt, response, tokens, latency, cost.
+- Never execute generated code outside the sandbox runner.
+- No hardcoded API keys. Read from environment via config.py.
+- Type hints everywhere. Small functions. Docstrings explaining WHY, not what.
+- Every module gets at least one pytest test. Tests must not call real LLMs (use a FakeLLM).
+- Keep prompts in src/skeptic/prompts/*.md, not inline.
+- Retry and budget limits come from config.py, never magic numbers.
+- Prefer clarity over cleverness. This code will be read by interviewers.
